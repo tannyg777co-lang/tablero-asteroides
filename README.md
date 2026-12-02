@@ -3,7 +3,7 @@
 Tablero en Streamlit que consume la API **NASA Asteroids NeoWs** (https://api.nasa.gov).
 Herramientas de Visualización · IDIA224 · Unidad III · UPQ
 
-**App publicada:** https://TU-APP.streamlit.app
+**App publicada:** https://tablero-asteroides-hyemgeqgjr9mbod5rehvxv.streamlit.app/
 
 ## Qué muestra
 - **Controles:** rango de fechas (vuelve a consultar la API), clase de tamaño, peligrosidad y distancia máxima de paso.
